@@ -30,11 +30,11 @@ I still got to visit my siblings in Metro Manila before my internship ends and g
 
 {{< figure
   src="https://cdn.eillanrt.com/gallery/my_bedspace_apartment_during_my_ojt_in_gentri.jpg"
-  alt="A photo of my bedspace apartment during my OJT in General Trias, Cavite"
-  caption="My humbling bedspace in Cavite."
+  alt="A photo of my apartment during my OJT in General Trias, Cavite"
+  caption="My humbling apartment in Cavite."
 >}}
 
-It was not the best bedspace in the world but this was my home for 38 days. And at least there were no roof leaks!
+It was not the best apartment in the world but this was my home for 38 days. And at least there were no roof leaks!
 
 ## Demanding bootcamp
 The bootcamp lasted for ~240 hours. The bootcamp covers the process of verifying an IC before being taped-out into an actual silicon. You can imagine my experience as a bootcamp participant like I am still a student attending my classes and answering assignments and activities but in a corporate office setting instead of classrooms. The engineers and my colleagues agree that the phase of the bootcamp was indeed fast. If you ask me how fast-phased it was, imagine a whole semester of your major course squashed into 5 weeks. Despite that, I still manage to pass with a relatively high grade 😅. Thanks to the considerate engineers, fellow bootcamp colleagues,  and my instructor (which also happens to speak Hiligaynon) who made my stay there enjoyable despite the challenging nature of the bootcamp.
