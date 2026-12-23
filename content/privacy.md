@@ -15,16 +15,16 @@ This blog may include posts on personal reflections, technical projects, and oth
 
 While I do not personally collect visitor data, I cannot guarantee that third-party services do not process information about your visit.
 
-# Hosting and Infrastructure
+# Hosting and Other Services
 
-This website relies on third-party service providers to make its content available, maintain security, and deliver resources to visitors.
+This website relies on third-party services to host its content, help visitors find it, and store some media.
 
 These services include:
 
 - **GitHub Pages:** Used for website hosting. GitHub may automatically process technical information, such as IP addresses, browser information, and request timestamps, for security, operational, and infrastructure purposes.
-- **Cloudflare:** Used for website infrastructure, security, content delivery, and media storage through its services, including Cloudflare R2. Cloudflare may process technical information, including IP addresses, browser details, and connection data, when visitors access the website or retrieve its resources.
+- **Cloudflare:** Its DNS service looks up the website's domain name and gives visitors' browsers the network address they need to connect to the site, which is hosted on GitHub Pages. Cloudflare also stores some gallery images through its R2 service. It may process basic technical information, such as network addresses and request details, when providing these services.
 
-I do not personally collect, maintain, or use these technical records to identify visitors or track their browsing activities. The collection, processing, and retention of information by these providers are governed by their respective privacy policies and practices.
+I do not personally collect, maintain, or use these technical records to identify visitors. The collection, processing, and retention of information by these providers are governed by their respective privacy policies and practices.
 
 For more information, please refer to:
 
@@ -43,7 +43,7 @@ This blog may contain links to external websites, software repositories, or thir
 
 # Analytics
 
-This blog uses Cloudflare Web Analytics to monitor aggregate page views and performance data. It is a privacy-first analytics service that uses browser-based beacons rather than cookies, local storage, or device fingerprinting. Cloudflare Web Analytics does not collect or process personal data from visitors. For more information, see the [Cloudflare Web Analytics privacy page](https://www.cloudflare.com/web-analytics/).
+This blog uses Cloudflare Web Analytics to understand how many people visit and how the site performs. It sends information about page visits to Cloudflare. Cloudflare says the service does not use cookies or identify people through device fingerprinting, but it may process basic technical information to provide analytics. I use the results to understand overall site usage, not to identify individual visitors. For more information, see the [Cloudflare Web Analytics privacy page](https://www.cloudflare.com/web-analytics/).
 
 # Cookies and Local Browser Preferences
 
