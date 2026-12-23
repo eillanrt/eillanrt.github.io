@@ -8,6 +8,11 @@
 
 /* General CSS */
 
+.post-content img {
+    display: block;
+    margin: 1rem auto;
+}
+
 .home-info ul {
     padding-inline-start: 20px;
 }
