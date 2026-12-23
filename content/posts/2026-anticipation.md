@@ -1,15 +1,20 @@
 ---
-author: ["Allan Robert Tan"]
-title: '2026 Anticipation'
-description: "Nothing to read much here. Just yapping about my expectations for 2026 and the post-work hangover from 2025."
-summary: "A year start reflection."
+author:
+  - Allan Robert Tan
+title: 2026 Anticipation
+description: Nothing to read much here. Just yapping about my expectations for 2026 and the post-work hangover from 2025.
+summary: A year start reflection.
 date: 2026-01-17T17:00:00+08:00
 draft: false
-tags: ['reflection']
-categories: ['personal']
-slug: '2026-anticipation'
+tags:
+  - reflection
+categories:
+  - personal
+slug: 2026-anticipation
 showToc: false
 math: true
+series:
+  - Yearly Anticipation
 ---
 
 # Hello 2026!

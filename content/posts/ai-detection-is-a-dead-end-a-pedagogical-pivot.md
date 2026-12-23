@@ -1,13 +1,18 @@
 ---
-author: ["Allan Robert Tan"]
-title: 'AI Detection is a Dead-End | A Pedagogical Pivot'
-description: "We cannot make students refrain from using AI totally. Can we integrate AI tools to accelerate students' learning method instead of working against it?"
-summary: "Talking about the use AI use in academic setting."
+author:
+  - Allan Robert Tan
+title: AI Detection is a Dead-End | A Pedagogical Pivot
+description: We cannot make students refrain from using AI totally. Can we integrate AI tools to accelerate students' learning method instead of working against it?
+summary: Talking about the use AI use in academic setting.
 date: 2026-01-05T15:11:10+08:00
 draft: false
-tags: ['Artificial Intelligece', 'Education', 'Opinion']
-categories: ['Engineering and Technology']
-slug: 'ai-detection-is-a-dead-end-a-pedagogical-pivot'
+tags:
+  - artificial-intelligence
+  - education
+  - opinion
+categories:
+  - Engineering and Technology
+slug: ai-detection-is-a-dead-end-a-pedagogical-pivot
 tocOpen: false
 ---
 
