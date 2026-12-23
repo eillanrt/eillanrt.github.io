@@ -47,7 +47,9 @@ figcaption {
 
 /* Arrow icons next to external links*/
 
-.post-content .post-basic-link[href^="http"]::after, .post-footer-links .post-basic-link[href^="http"]::after {
+.post-content .post-basic-link[href^="http"]::after,
+.post-footer-links .post-basic-link[href^="http"]::after,
+.footer a[href^="http"]::after {
     content: "";
     display: inline-block;
     width: 0.8em;
