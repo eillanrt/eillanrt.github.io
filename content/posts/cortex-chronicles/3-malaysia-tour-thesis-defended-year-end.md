@@ -91,7 +91,7 @@ Speaking of toilets, some of the toilets in tourist destinations require payment
 Additionally, they drive on the left side of the road—steering wheel on the right. It could be disorienting at first especially when crossing the road or getting on the bus.
 
 ## Going back home
-Going back to the Philippines did not go as smooth as planned. Our flight from KL to Manila got delayed for roughly an hour due to the ASEAN event. We arrived at NAIA at around 6:30 AM, too late to check-in for our 7:10 AM flight back to Bacolod. I don't know why the organizers didn't book it as a connecting flight. We stayed at NAIA Terminal 3 until the afternoon as we had to catch the next flight to Bacolod—as chance passengers. But it's okay though—at least they gave us a burger and a bottle of water.
+Going back to the Philippines did not go as smooth as planned. Our flight from KL to Manila got delayed for roughly an hour due to the ASEAN event. We arrived at NAIA at around 6:30 AM, too late to check-in for our 7:10 AM flight back to Bacolod. I don't know why the organizers didn't book it as a connecting flight. We stayed at NAIA Terminal 3 until the afternoon as we had to catch the next flight to Bacolod—as chance passengers. But it's okay though—at least they gave us a burger and a bottle of water upon arrival from KL.
 
 Fortunately, everyone got home safe and sound despite the the hassle.
 
