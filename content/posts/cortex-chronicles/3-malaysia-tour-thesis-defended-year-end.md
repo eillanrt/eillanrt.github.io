@@ -91,11 +91,11 @@ Speaking of toilets, some of the toilets in tourist destinations require payment
 Additionally, they drive on the left side of the road—steering wheel on the right. It could be disorienting at first especially when crossing the road or getting on the bus.
 
 ## Going back home
-Going back to the Philippines did not go as smooth as planned. Our flight from KL to Manila got delayed for roughly an hour due to the ASEAN event. We arrived at NAIA at around 6:30 AM, too late to check-in for our 7:10 AM flight back to Bacolod. So stayed at NAIA Terminal 3 until the afternoon as we had to catch the next flight to Bacolod—as chance passenger. But it's okay though—at least they gave us a burger and a bottle of water.
+Going back to the Philippines did not go as smooth as planned. Our flight from KL to Manila got delayed for roughly an hour due to the ASEAN event. We arrived at NAIA at around 6:30 AM, too late to check-in for our 7:10 AM flight back to Bacolod. I don't know why the organizers didn't book it as a connecting flight. We stayed at NAIA Terminal 3 until the afternoon as we had to catch the next flight to Bacolod—as chance passengers. But it's okay though—at least they gave us a burger and a bottle of water.
 
 Fortunately, everyone got home safe and sound despite the the hassle.
 
-When you are travelling with Cebu pacific next time, make sure you understand the menu. During our flight from KUL to MNL, my friend and I bought a Coca-Cola in can worth 150 pesos, mistakenly thinking we were getting 2 cans. Then the flight attendant told us it's 150 pesos for each can. We hesitated to cancel our order and compelled to just buy it. Apparently, the purchasing power of the Philippine pesos weakens on the altitude.
+When you are travelling with Cebu pacific next time, make sure you understand their food selection. During our flight from KUL to MNL, my friend and I bought a Coca-Cola in can worth 150 pesos, mistakenly thinking we were getting 2 cans. Then the flight attendant told us it's 150 pesos for each can. We hesitated to cancel our order and compelled to just buy it. Apparently, the purchasing power of the Philippine pesos weakens on the altitude.
 
 # Thesis defended
 Finally! After months of working with our prototype to work, benchmarking the results, and writing the paper, we successfully have our thesis defended with minor revisions. I made it open source for the interested. Here is the [GitHub repository](https://github.com/eillanrt/FloatMega328P).
