@@ -69,7 +69,7 @@ I asked ChatGPT why is that and it actually made sense. It turns out it is actua
   src="https://cdn.eillanrt.com/miscellaneous/keluar_explanation_1.png"
   width="320"
   caption="ChatGPT explains the what seems to be a pointless door at first."
-  alt="ChatGPT explains the what seems to be a pointless door at first"
+  alt="A screenshot of a ChatGPT explanation featuring a diagram comparing normal operation, where a central door sits between open passages, to a fire scenario, where side shutters drop down and the door becomes an exit."
 >}}
 
 ## Making a friend abroad
