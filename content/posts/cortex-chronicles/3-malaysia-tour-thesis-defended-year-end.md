@@ -100,11 +100,10 @@ When you are travelling with Cebu pacific next time, make sure you understand th
 # Thesis defended
 Finally! After months of working with our prototype to work, benchmarking the results, and writing the paper, we successfully have our thesis defended with minor revisions. I made it open source for the interested. Here is the [GitHub repository](https://github.com/eillanrt/FloatMega328P).
 
-
 {{< figure
   src="https://cdn.eillanrt.com/gallery/thesis_defended_unor.jpeg"
   caption="Post-defense shot"
-  alt="ChatGPT explains the what seems to be a pointless door at first"
+  alt="A picture of my thesis partner and me with the panelists and our thesis adviser, with the TV displaying our thesis title behind us."
 >}}
 
 
