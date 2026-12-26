@@ -3,7 +3,7 @@ author:
   - Allan Robert Tan
 title: "Cortex Chronicles #3: Malaysia tour, thesis defended, and year-end."
 description: I talk about our educational tour in Malaysia, defending our thesis, and the year-end.
-summary: I talk about our educational tour in Malaysia, defending our thesis, and some year-end thoughts.
+summary: I talk about our educational tour in Malaysia, defending our thesis, and the year-end.
 date: 2026-12-26T16:20:00+08:00
 draft: false
 tags:
