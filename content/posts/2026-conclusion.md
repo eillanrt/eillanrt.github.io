@@ -17,7 +17,7 @@ categories:
 slug: 2026-conclusion
 ---
 # 2026 in hindsight 
-On January 17, 2026 I published my expectations for 2026. In retrospect, I realized I was having a taste of imposter syndrome and I was kinda lost to what actually pursue as a computer engineering student. I even used big words to sound smart—it felt like I had to sell myself at that time. Despite the misgivings, it was some sort of serendipity that I was reading about the semiconductor industry last January then on February, an opportunity came up to apply for a design verification internship.
+On January 17, 2026 I published my [expectations for 2026](https://blog.eillanrt.com/posts/2026-anticipation/). In retrospect, I realized I was having a taste of imposter syndrome and I was kinda lost to what actually pursue as a computer engineering student. I even used big words to sound smart—it felt like I had to sell myself at that time. Despite the misgivings, it was some sort of serendipity that I was reading about the semiconductor industry last January then on February, an opportunity came up to apply for a design verification internship.
 
 The thing about computer engineering is that the field is so broad. I would say that lot of us undergraduates in that field do not really know what to pursue—at least not yet. Web development, software engineering, cyber security, semiconductors, networking, data analysis, IT support, and many more. It is easy to feel lost if you do not know which path to take. I will write a separate post about pursuing a bachelor's degree in computer engineering here in the Philippines soon.
 
