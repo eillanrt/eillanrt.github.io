@@ -11,9 +11,9 @@ build:
   writeStats: true
 menu:
   main:
-    - identifier: posts
-      name: Posts
-      url: /posts/
+    - identifier: archives
+      name: Archives
+      url: /archives/
       weight: 10
     - identifier: gallery
       name: Gallery
