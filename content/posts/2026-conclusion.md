@@ -15,6 +15,8 @@ tags:
 categories:
   - personal
 slug: 2026-conclusion
+series:
+  - Yearly Conclusion
 ---
 # 2026 in hindsight 
 On January 17, 2026 I published my [expectations for 2026](https://blog.eillanrt.com/posts/2026-anticipation/). In retrospect, I realized I was having a taste of imposter syndrome and I was kinda lost to what actually pursue as a computer engineering student. I even used big words to sound smart—it felt like I had to sell myself at that time. Despite the misgivings, it was some sort of serendipity that I was reading about the semiconductor industry last January then on February, an opportunity came up to apply for a design verification internship.
