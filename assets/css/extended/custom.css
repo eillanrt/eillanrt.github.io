@@ -45,6 +45,32 @@ figcaption {
     text-align: center;
 }
 
+.not-found {
+    position: static;
+    flex-direction: column;
+    gap: 1rem;
+    min-height: 60vh;
+    height: auto;
+    font-size: inherit;
+    text-align: center;
+}
+
+.not-found-code {
+    font-size: clamp(6rem, 20vw, 10rem);
+    line-height: 1;
+}
+
+.not-found-message {
+    margin: 0;
+    color: var(--secondary);
+}
+
+.not-found-home {
+    color: var(--primary);
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+}
+
 /* Arrow icons next to external links*/
 
 .post-content .post-basic-link[href^="http"]::after,
