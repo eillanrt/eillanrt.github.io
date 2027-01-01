@@ -73,7 +73,7 @@ I asked ChatGPT why is that and it actually made sense. It turns out it is actua
 >}}
 
 ## Making a friend abroad
-Perhaps this is the most unexpected and warmest thing that happened to me outside the itinerary. On the last day of our trip, we checked out of the hotel at 11AM. Our tour bus, however, will fetch us by 4PM. Some of my friends and I decided to stroll around for a while near WP Hotel to pass some time. We checked ZUS coffee out and some of my friend ate footlong at Subway afterwards. We still had so much time so we visited a mall. We eventually got split as we were exploring the area. One of my friends and I ended up talking to girl who worked there. Those doors I was talking about above? We used that as an excuse to talk to her—the conversation went great! (I just hope we didn't interrupt her shift though 😅)
+Perhaps this is the most unexpected and warmest thing that happened to me outside the itinerary. On the last day of our trip, we checked out of the hotel at 11AM. Our tour bus, however, will fetch us by 4PM. Some of my friends and I decided to stroll around for a while near WP Hotel to pass some time. We checked ZUS coffee out and some of my friend ate footlong at Subway afterwards. We still had so much time so we visited a mall. We eventually got split as we were exploring the area. One of my friends and I ended up talking to a girl who worked there. Those doors I was talking about above? We used that as an excuse to talk to her—the conversation went great! (I just hope we didn't interrupt her shift though 😅)
 
 We ended up exchanging names and Instagram handles. Perhaps some of the most endearing moments of our trip were the ones we never planned.
 
