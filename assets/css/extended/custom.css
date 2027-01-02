@@ -47,6 +47,10 @@
 
 /* General CSS */
 
+html.grayscale-day {
+    filter: grayscale(1);
+}
+
 @media (prefers-reduced-motion: no-preference) {
     html[data-theme],
     html[data-theme] body,
